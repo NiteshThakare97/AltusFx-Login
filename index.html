@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Signup - Altusfx</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/Favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- <div id="left">
+        <img src="images/Left-Image.png" alt="">
+    </div>
+    <div id="right">
+        <img src="images/Right-Image.png" alt="">
+    </div> -->
+    <div id="mob-text">
+        <img src="images/Mobile/Text_withlogo.png" alt="">
+    </div>
+    <div class="container d-flex align-items-center" id="sec1">
+        <div class="card shadow-lg p-4">
+            <!-- Tabs -->
+            <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab">Login</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button" role="tab">Register</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="myTabContent">
+                <!-- Login Form -->
+                <div class="tab-pane fade show active" id="login" role="tabpanel">
+                    <form>
+                        <div class="input-group mb-3 mt-3">
+                            <input type="text" class="form-control" placeholder="Email" aria-label="Recipient’s username" aria-describedby="basic-addon2">
+                            <span class="input-group-text" id="basic-addon2">
+                                <img src="images/Icon/mail.png" alt="" width="16px">
+                            </span>
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="Password" aria-label="Recipient’s username" aria-describedby="basic-addon2">
+                            <span class="input-group-text" id="basic-addon2"><img src="images/Icon/eye.png" alt="" width="20px"></span>
+                        </div>
+                        <div class="mb-4 mt-1 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Remember me</label>
+                        </div>
+                        <div class="mt-4">
+                            <a class="forpass" href="">Forgot password?</a>
+                        </div>
+                        <div class="mt-2">
+                            <a class="forpass" href="">Couldn't confirm email?</a>
+                        </div>
+                        <div class="card-btn">
+                            <button type="submit" class="btn btngradient">Login</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Signup Form -->
+                <div class="tab-pane fade" id="signup" role="tabpanel">
+                    <form class="row g-2">
+                        <div class="col-md-6 mt-4">
+                            <input type="text" class="form-control" id="validationDefault01" placeholder="First name" required>
+                        </div>
+                        <div class="col-md-6 mt-4">
+                            <input type="text" class="form-control" id="validationDefault02" placeholder="Last name" required>
+                        </div>
+                        <div class="input-group mt-3">
+                            <input type="text" class="form-control" placeholder="Email" aria-label="Recipient’s username" aria-describedby="basic-addon2" style="border-width: 1px 0px 1px 1px;">
+                            <span class="input-group-text" id="basic-addon2">
+                                <img src="images/Icon/mail.png" alt="" width="16px">
+                            </span>
+                        </div>
+                        <div class="mt-3">
+                            <div class="input-group has-validation">
+                                <span class="input-group-text" id="inputGroupPrepend" style=" border-radius: 3px 0px 0px 3px;"><img src="images/Icon/Mobile.png" alt="" width="20px"></span>
+                                <input type="tel" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" placeholder="Mobile Number" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-3">
+                            <div class="input-group">
+                                <input type="password" class="form-control" id="signupPassword" placeholder="Enter Password">
+                                <span class="input-group-text" id="basic-addon2">
+                                <img src="images/Icon/eye.png" alt="" width="20px">
+                            </span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-3">
+                            <input type="password" class="form-control" id="signupPassword" placeholder="Reenter Password">
+                        </div>
+                        <div class="mt-3">
+                            <a class="forpass" href="">I have a partner code</a>
+                        </div>
+                        <div class="card-btn">
+                            <button type="submit" class="btn btngradient">Register</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="text-center">
+        <p style="color: #b9a7b0; font-size: 12px;">Copyright 2025 &copy; All Right Reserved by Altusfx</p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

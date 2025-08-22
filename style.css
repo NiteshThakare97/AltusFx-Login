@@ -1,0 +1,162 @@
+body {
+    background-image: url(./images/Login.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#left,
+#right {
+    position: absolute;
+    display: none;
+}
+
+#left {
+    left: 0%;
+    top: 20%;
+}
+
+#right {
+    top: 0%;
+    right: 0%;
+}
+
+.nav-tabs .nav-item {
+    width: 50%;
+}
+
+.nav-tabs .nav-link {
+    width: 100%;
+}
+
+.nav-tabs {
+    border: 1px solid #7f809a;
+    border-width: 0px 0px 1px 0px;
+}
+
+.form-check-input {
+    border: 1px solid #7f809a;
+}
+
+.form-control {
+    border: 1px solid #7f809a;
+    padding: 12px 12px 12px 15px;
+    /* border-width: 1px 0px 1px 1px; */
+    font-size: 0.9rem;
+}
+
+.input-group-text {
+    border: 1px solid #7f809a;
+    border-width: 1px 1px 1px 1px;
+}
+
+.forpass {
+    border-bottom: 1px solid #ba5377;
+    color: #4e567a;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btngradient {
+    background: linear-gradient(90deg, #b5537b, #5158c6);
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 10px 30px;
+    width: 35%;
+    border-radius: 4px;
+}
+
+.card-btn {
+    text-align: center;
+    margin-top: 50px;
+    /* bottom: 0px;
+    position: relative; */
+}
+
+.input-group-text {
+    background-color: transparent;
+}
+
+#sec1 {
+    padding: 17% 0% 10%;
+    justify-content: end;
+}
+
+#sec1 .card {
+    width: 28rem;
+}
+
+.nav-link {
+    color: #000;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: transparent;
+    border-width: 0px 0px 3px 0px;
+    border-style: solid;
+    border-color: #ba5377;
+    font-weight: 400;
+}
+
+#login form .form-control {
+    border-width: 1px 0px 1px 1px;
+}
+
+#login form .input-group-text {
+    border-width: 1px 1px 1px 0px;
+}
+
+#mob-text {
+    display: none;
+}
+
+@media only screen and (max-width: 1024px) {
+    body {
+        background-image: url(images/Mobile/BG_mobile.png) !important;
+    }
+    #sec1 {
+        justify-content: center;
+    }
+    #right {
+        display: block;
+        z-index: -1;
+        opacity: 0.5;
+    }
+    #mob-text {
+        display: block;
+        position: absolute;
+        top: 44px;
+        text-align: center;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 1100px) {
+    #mob-text img {
+        width: 52%;
+    }
+    #mob-text {
+        left: 13%;
+    }
+    #sec1 {
+        padding: 27% 0% 6%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .btngradient {
+        width: 50%;
+    }
+    #sec1 {
+        padding: 52% 4% 11%;
+    }
+    #right {
+        text-align: end;
+    }
+    #right img {
+        width: 80%;
+    }
+    #mob-text img {
+        width: 70%;
+    }
+}
